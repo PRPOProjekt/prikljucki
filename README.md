@@ -4,6 +4,8 @@ Za vsako stavbo pove, katero tehnologijo ponuja Telemach in kaj ponujajo drugi o
 
 Del projekta **Naslovi z zemljevida v Google Sheets** pri predmetu PRPO 2026/27.
 
+> **Stanje (31. 12. 2026):** storitev je v pripravi, kode še ni. API, pravila, uvoz in zgradba spodaj opisujejo načrtovano delovanje.
+
 ## Storitve in lastništvo
 
 | Storitev | Kaj dela | Vrata | Lastnik |
